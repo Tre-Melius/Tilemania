@@ -231,7 +231,7 @@ MonoBehaviour:
   jumpHeight: 5
   climbSpeed: 5
   deathKick: {x: 10, y: 20}
-  Bullet: {fileID: 0}
+  bullet: {fileID: 2058325970085662525, guid: 184fe4a3fb8678a42a40fef07e02fcf8, type: 3}
   gun: {fileID: 9149438718605494563}
 --- !u!61 &1666415079566343729
 BoxCollider2D:

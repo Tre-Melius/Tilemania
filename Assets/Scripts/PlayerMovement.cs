@@ -7,7 +7,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] float jumpHeight = 5f;
     [SerializeField] float climbSpeed = 5f;
     [SerializeField] Vector2 deathKick = new Vector2(10f,20f);
-    [SerializeField] GameObject Bullet;
+    [SerializeField] GameObject bullet;
     [SerializeField] Transform gun;
 
     BoxCollider2D feetCollider;
@@ -106,7 +106,7 @@ public class PlayerMovement : MonoBehaviour
     void OnAttack(InputValue value)
     {
         if(!isAlive) { return;}
-        Instantiate(Bullet, gun.position, transform.rotation);
+        Instantiate(bullet, gun.position, transform.rotation);
     }
 
     public void Die()

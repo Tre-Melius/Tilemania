@@ -23,7 +23,7 @@ TagManager:
   - Enemy
   - Hazards
   - Bullets
-  - 
+  - Interactables
   - 
   - 
   - 
@@ -62,6 +62,9 @@ TagManager:
     locked: 0
   - name: Enemy
     uniqueID: 1938605341
+    locked: 0
+  - name: Interactables
+    uniqueID: 1160389259
     locked: 0
   - name: Player
     uniqueID: 3649773177
