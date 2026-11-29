@@ -1,7 +1,13 @@
+using System;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameSession : MonoBehaviour
 {
+    [SerializeField] int playerLives = 3;
+
+
+
     void Awake()
     {
         //create our singleton
@@ -17,8 +23,30 @@ public class GameSession : MonoBehaviour
     }
 
 
-    //when player dies reduce life count, & if none are left restart entire game
+    public void ProcessPlayerDeath()
+    {
+        if (playerLives > 1)
+        {
+            ReduceLife();
+        }
+        else
+        {
+            ResetGameSession();
+        }
+    }
 
+    void ReduceLife()
+    {
+        playerLives--;
+        int currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
+        SceneManager.LoadScene(currentSceneIndex);
+    }
+    
+    void ResetGameSession()
+    {
+        SceneManager.LoadScene(0);
+        Destroy(gameObject);
+    }
 
     void Start()
     {
