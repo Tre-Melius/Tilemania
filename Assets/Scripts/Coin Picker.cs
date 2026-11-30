@@ -3,6 +3,7 @@ using UnityEngine;
 public class CoinPicker : MonoBehaviour
 {
     [SerializeField] AudioClip coinPickupSFX;
+    [SerializeField] int pointsForCoinPickup = 150;
     bool wasCollected = false;
 
 
@@ -11,6 +12,7 @@ public class CoinPicker : MonoBehaviour
         if(other.CompareTag("Player") && !wasCollected)
         {
             wasCollected = true;
+            FindFirstObjectByType<GameSession>().AddToScore(pointsForCoinPickup);
             AudioSource.PlayClipAtPoint(coinPickupSFX, transform.position);
             gameObject.SetActive(false);
             Destroy(gameObject);

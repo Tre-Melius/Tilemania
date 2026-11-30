@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 2638694726239069782}
   - component: {fileID: 7035499222164566921}
   - component: {fileID: 3291255491103231934}
-  - component: {fileID: 6928045122544572261}
+  - component: {fileID: 9107258988879349290}
   m_Layer: 13
   m_Name: Bullet
   m_TagString: Untagged
@@ -81,7 +81,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -645194119
-  m_SortingLayer: 7
+  m_SortingLayer: 8
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 383701270112291272, guid: 8d9e4cb1a94310449b0c72419141eaeb, type: 3}
@@ -158,7 +158,7 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.26
---- !u!114 &6928045122544572261
+--- !u!114 &9107258988879349290
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -167,7 +167,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 2058325970085662525}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2027a9cc7f458ea479822b4dcc5bc5a2, type: 3}
+  m_Script: {fileID: 11500000, guid: 70279b8160bd163418ca56955f4170f3, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
+  m_EditorClassIdentifier: Assembly-CSharp::Bullet
   bulletSpeed: 20

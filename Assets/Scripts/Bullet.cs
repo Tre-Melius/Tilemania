@@ -1,8 +1,9 @@
 using UnityEngine;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+public class Bullet : MonoBehaviour
 {
     [SerializeField] float bulletSpeed = 20f;
+    [SerializeField] int pointsForEnemyKill = 350;
     Rigidbody2D myRigidbody;
     PlayerMovement player;
     float xSpeed;
@@ -23,6 +24,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
     {
         if(other.CompareTag("Enemy"))
         {
+            FindFirstObjectByType<GameSession>().AddToScore(pointsForEnemyKill);
             Destroy(other.gameObject);
         }
         Destroy(gameObject);
